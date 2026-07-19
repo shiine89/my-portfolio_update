@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Freelancer Marketplace Platform">
+  <defs>
+    <linearGradient id="bg6" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffe4e6"/>
+      <stop offset="1" stop-color="#fce7f3"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg6)"/>
+  <!-- Two profile cards connected -->
+  <g transform="translate(60 70)">
+    <!-- Freelancer card -->
+    <rect width="200" height="260" rx="14" fill="#fff" stroke="#be185d" stroke-width="2"/>
+    <rect width="200" height="60" rx="14 14 0 0" fill="#fbcfe8"/>
+    <circle cx="100" cy="30" r="26" fill="#be185d"/>
+    <circle cx="100" cy="24" r="10" fill="#fce7f3"/>
+    <path d="M82 50 a18 18 0 0 1 36 0 z" fill="#fce7f3"/>
+    <text x="100" y="86" text-anchor="middle" fill="#831843" font-family="ui-sans-serif" font-size="14" font-weight="700">Amina, Designer</text>
+    <text x="100" y="102" text-anchor="middle" fill="#be185d" font-family="ui-sans-serif" font-size="10">UI/UX · Branding</text>
+    <!-- Stars -->
+    <g transform="translate(60 116)">
+      <g fill="#facc15"><polygon points="8,0 10,5 16,6 11,10 12,16 8,13 4,16 5,10 0,6 6,5"/></g>
+      <g transform="translate(20 0)" fill="#facc15"><polygon points="8,0 10,5 16,6 11,10 12,16 8,13 4,16 5,10 0,6 6,5"/></g>
+      <g transform="translate(40 0)" fill="#facc15"><polygon points="8,0 10,5 16,6 11,10 12,16 8,13 4,16 5,10 0,6 6,5"/></g>
+      <g transform="translate(60 0)" fill="#facc15"><polygon points="8,0 10,5 16,6 11,10 12,16 8,13 4,16 5,10 0,6 6,5"/></g>
+      <g transform="translate(80 0)" fill="#facc15"><polygon points="8,0 10,5 16,6 11,10 12,16 8,13 4,16 5,10 0,6 6,5"/></g>
+    </g>
+    <!-- Tags -->
+    <g transform="translate(20 144)">
+      <rect width="60" height="22" rx="11" fill="#fce7f3"/>
+      <text x="30" y="15" text-anchor="middle" fill="#be185d" font-family="ui-sans-serif" font-size="9" font-weight="600">Figma</text>
+      <rect x="68" width="50" height="22" rx="11" fill="#fce7f3"/>
+      <text x="93" y="15" text-anchor="middle" fill="#be185d" font-family="ui-sans-serif" font-size="9" font-weight="600">React</text>
+      <rect y="28" width="80" height="22" rx="11" fill="#fce7f3"/>
+      <text x="40" y="43" text-anchor="middle" fill="#be185d" font-family="ui-sans-serif" font-size="9" font-weight="600">Branding</text>
+    </g>
+    <rect x="20" y="220" width="160" height="26" rx="13" fill="#be185d"/>
+    <text x="100" y="237" text-anchor="middle" fill="#fff" font-family="ui-sans-serif" font-size="10" font-weight="700">HIRE ME</text>
+  </g>
+  <!-- Arrow / contract -->
+  <g transform="translate(280 180)">
+    <line x1="0" y1="20" x2="80" y2="20" stroke="#be185d" stroke-width="3" stroke-dasharray="4 4"/>
+    <polygon points="80,12 96,20 80,28" fill="#be185d"/>
+    <rect x="-6" y="-6" width="50" height="20" rx="10" fill="#fff" stroke="#be185d" stroke-width="1.5"/>
+    <text x="19" y="8" text-anchor="middle" fill="#be185d" font-family="ui-sans-serif" font-size="9" font-weight="700">ESCROW</text>
+  </g>
+  <!-- Client card -->
+  <g transform="translate(380 100)">
+    <rect width="160" height="200" rx="14" fill="#fff" stroke="#be185d" stroke-width="2"/>
+    <rect width="160" height="46" rx="14 14 0 0" fill="#fbcfe8"/>
+    <circle cx="80" cy="23" r="20" fill="#9d174d"/>
+    <text x="80" y="74" text-anchor="middle" fill="#831843" font-family="ui-sans-serif" font-size="12" font-weight="700">Tech Startup</text>
+    <text x="80" y="88" text-anchor="middle" fill="#be185d" font-family="ui-sans-serif" font-size="9">Hiring a Designer</text>
+    <g transform="translate(15 105)">
+      <rect width="130" height="28" rx="6" fill="#fff" stroke="#f9a8d4"/>
+      <rect x="8" y="10" width="60" height="4" rx="2" fill="#be185d" opacity=".6"/>
+      <rect x="8" y="18" width="40" height="3" rx="1.5" fill="#be185d" opacity=".4"/>
+    </g>
+    <g transform="translate(15 140)">
+      <rect width="130" height="28" rx="6" fill="#fff" stroke="#f9a8d4"/>
+      <rect x="8" y="10" width="80" height="4" rx="2" fill="#be185d" opacity=".6"/>
+      <rect x="8" y="18" width="50" height="3" rx="1.5" fill="#be185d" opacity=".4"/>
+    </g>
+  </g>
+  <!-- Money badge -->
+  <g transform="translate(40 40)">
+    <circle r="22" fill="#fff" stroke="#16a34a" stroke-width="2"/>
+    <text y="6" text-anchor="middle" fill="#16a34a" font-family="ui-sans-serif" font-size="20" font-weight="700">$</text>
+  </g>
+</svg>

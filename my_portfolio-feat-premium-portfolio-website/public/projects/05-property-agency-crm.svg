@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Property Agency CRM">
+  <defs>
+    <linearGradient id="bg5" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#fef3c7"/>
+      <stop offset="1" stop-color="#ffedd5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg5)"/>
+  <!-- Kanban board -->
+  <g transform="translate(40 50)">
+    <rect width="520" height="310" rx="14" fill="#fff7ed" stroke="#9a3412" stroke-width="2"/>
+    <!-- Column 1: New Leads -->
+    <g transform="translate(20 20)">
+      <rect width="150" height="270" rx="8" fill="#fff" stroke="#fed7aa"/>
+      <rect width="150" height="28" rx="8 8 0 0" fill="#fdba74"/>
+      <text x="12" y="20" fill="#7c2d12" font-family="ui-sans-serif" font-size="12" font-weight="700">NEW LEADS · 4</text>
+      <g transform="translate(8 40)">
+        <rect width="134" height="60" rx="6" fill="#fff7ed" stroke="#fdba74"/>
+        <circle cx="14" cy="20" r="8" fill="#f97316"/>
+        <rect x="28" y="14" width="80" height="6" rx="3" fill="#9a3412"/>
+        <rect x="28" y="26" width="50" height="5" rx="2.5" fill="#c2410c" opacity=".6"/>
+        <rect x="10" y="42" width="100" height="4" rx="2" fill="#fdba74"/>
+      </g>
+      <g transform="translate(8 110)">
+        <rect width="134" height="60" rx="6" fill="#fff7ed" stroke="#fdba74"/>
+        <circle cx="14" cy="20" r="8" fill="#f97316"/>
+        <rect x="28" y="14" width="70" height="6" rx="3" fill="#9a3412"/>
+        <rect x="28" y="26" width="40" height="5" rx="2.5" fill="#c2410c" opacity=".6"/>
+        <rect x="10" y="42" width="80" height="4" rx="2" fill="#fdba74"/>
+      </g>
+      <g transform="translate(8 180)">
+        <rect width="134" height="60" rx="6" fill="#fff7ed" stroke="#fdba74"/>
+        <circle cx="14" cy="20" r="8" fill="#f97316"/>
+        <rect x="28" y="14" width="90" height="6" rx="3" fill="#9a3412"/>
+        <rect x="28" y="26" width="55" height="5" rx="2.5" fill="#c2410c" opacity=".6"/>
+        <rect x="10" y="42" width="70" height="4" rx="2" fill="#fdba74"/>
+      </g>
+    </g>
+    <!-- Column 2: Viewings -->
+    <g transform="translate(185 20)">
+      <rect width="150" height="270" rx="8" fill="#fff" stroke="#fed7aa"/>
+      <rect width="150" height="28" rx="8 8 0 0" fill="#fb923c"/>
+      <text x="12" y="20" fill="#7c2d12" font-family="ui-sans-serif" font-size="12" font-weight="700">VIEWINGS · 3</text>
+      <g transform="translate(8 40)">
+        <rect width="134" height="60" rx="6" fill="#fff7ed" stroke="#fb923c"/>
+        <rect x="10" y="10" width="30" height="40" rx="3" fill="#fdba74"/>
+        <rect x="48" y="14" width="70" height="6" rx="3" fill="#9a3412"/>
+        <rect x="48" y="26" width="40" height="5" rx="2.5" fill="#c2410c" opacity=".6"/>
+        <rect x="10" y="52" width="100" height="4" rx="2" fill="#fb923c"/>
+      </g>
+      <g transform="translate(8 110)">
+        <rect width="134" height="60" rx="6" fill="#fff7ed" stroke="#fb923c"/>
+        <rect x="10" y="10" width="30" height="40" rx="3" fill="#fdba74"/>
+        <rect x="48" y="14" width="60" height="6" rx="3" fill="#9a3412"/>
+        <rect x="48" y="26" width="50" height="5" rx="2.5" fill="#c2410c" opacity=".6"/>
+        <rect x="10" y="52" width="80" height="4" rx="2" fill="#fb923c"/>
+      </g>
+    </g>
+    <!-- Column 3: Offers -->
+    <g transform="translate(350 20)">
+      <rect width="150" height="270" rx="8" fill="#fff" stroke="#fed7aa"/>
+      <rect width="150" height="28" rx="8 8 0 0" fill="#ea580c"/>
+      <text x="12" y="20" fill="#fff" font-family="ui-sans-serif" font-size="12" font-weight="700">OFFERS · 2</text>
+      <g transform="translate(8 40)">
+        <rect width="134" height="60" rx="6" fill="#fff7ed" stroke="#ea580c"/>
+        <rect x="10" y="10" width="30" height="40" rx="3" fill="#fb923c"/>
+        <rect x="48" y="14" width="60" height="6" rx="3" fill="#9a3412"/>
+        <rect x="48" y="26" width="40" height="5" rx="2.5" fill="#c2410c" opacity=".6"/>
+        <rect x="10" y="52" width="100" height="4" rx="2" fill="#ea580c"/>
+      </g>
+    </g>
+  </g>
+  <!-- Floating agent avatar -->
+  <g transform="translate(490 30)">
+    <circle r="22" fill="#fff" stroke="#9a3412" stroke-width="2"/>
+    <circle r="14" cy="-3" fill="#fb923c"/>
+    <path d="M-14 16 a14 14 0 0 1 28 0 z" fill="#9a3412"/>
+  </g>
+</svg>

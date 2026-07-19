@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="AI Business Analytics Dashboard">
+  <defs>
+    <linearGradient id="bg4" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ecfccb"/>
+      <stop offset="1" stop-color="#dcfce7"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg4)"/>
+  <!-- Dashboard frame -->
+  <g transform="translate(60 50)">
+    <rect width="480" height="300" rx="14" fill="#0f172a"/>
+    <rect x="14" y="14" width="452" height="272" rx="8" fill="#1e293b"/>
+    <!-- Topbar -->
+    <rect x="14" y="14" width="452" height="32" rx="8 8 0 0" fill="#0f172a"/>
+    <circle cx="32" cy="30" r="4" fill="#ef4444"/>
+    <circle cx="46" cy="30" r="4" fill="#f59e0b"/>
+    <circle cx="60" cy="30" r="4" fill="#10b981"/>
+    <rect x="80" y="24" width="200" height="12" rx="6" fill="#334155"/>
+    <!-- KPI cards -->
+    <g transform="translate(30 60)">
+      <rect width="130" height="70" rx="8" fill="#0f172a" stroke="#334155"/>
+      <rect x="12" y="14" width="40" height="6" rx="3" fill="#64748b"/>
+      <text x="12" y="50" fill="#a7f3d0" font-family="ui-sans-serif" font-size="20" font-weight="700">$84.2K</text>
+      <rect x="12" y="58" width="60" height="4" rx="2" fill="#10b981"/>
+    </g>
+    <g transform="translate(170 60)">
+      <rect width="130" height="70" rx="8" fill="#0f172a" stroke="#334155"/>
+      <rect x="12" y="14" width="50" height="6" rx="3" fill="#64748b"/>
+      <text x="12" y="50" fill="#fde68a" font-family="ui-sans-serif" font-size="20" font-weight="700">12,409</text>
+      <rect x="12" y="58" width="40" height="4" rx="2" fill="#f59e0b"/>
+    </g>
+    <g transform="translate(310 60)">
+      <rect width="140" height="70" rx="8" fill="#0f172a" stroke="#334155"/>
+      <rect x="12" y="14" width="60" height="6" rx="3" fill="#64748b"/>
+      <text x="12" y="50" fill="#bae6fd" font-family="ui-sans-serif" font-size="20" font-weight="700">98% acc</text>
+      <rect x="12" y="58" width="70" height="4" rx="2" fill="#22d3ee"/>
+    </g>
+    <!-- Chart area -->
+    <g transform="translate(30 150)">
+      <rect width="420" height="120" rx="8" fill="#0f172a" stroke="#334155"/>
+      <!-- Grid -->
+      <line x1="20" y1="30" x2="400" y2="30" stroke="#1e293b" stroke-width="1"/>
+      <line x1="20" y1="60" x2="400" y2="60" stroke="#1e293b" stroke-width="1"/>
+      <line x1="20" y1="90" x2="400" y2="90" stroke="#1e293b" stroke-width="1"/>
+      <!-- Actual line -->
+      <polyline points="20,90 60,75 100,82 140,60 180,55 220,40 260,48 300,30 340,38 380,22 400,28" fill="none" stroke="#10b981" stroke-width="3"/>
+      <!-- Forecast line (dashed) with confidence band -->
+      <path d="M400 28 L430 18 L470 22 L500 12" fill="none" stroke="#22d3ee" stroke-width="3" stroke-dasharray="6 4"/>
+      <path d="M400 28 L430 28 L470 36 L500 30 L500 0 L430 0 Z" fill="#22d3ee" opacity=".15"/>
+      <path d="M400 28 L430 8 L470 12 L500 0" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="0"/>
+      <path d="M400 28 L430 18 L470 22 L500 12" fill="none" stroke="#22d3ee" stroke-width="2.5" stroke-dasharray="6 4"/>
+      <!-- Bars -->
+      <g fill="#10b981" opacity=".7">
+        <rect x="30" y="80" width="10" height="20" rx="2"/>
+        <rect x="70" y="65" width="10" height="35" rx="2"/>
+        <rect x="110" y="72" width="10" height="28" rx="2"/>
+        <rect x="150" y="50" width="10" height="50" rx="2"/>
+        <rect x="190" y="45" width="10" height="55" rx="2"/>
+      </g>
+    </g>
+  </g>
+  <!-- Sparkle AI icon -->
+  <g transform="translate(510 40)">
+    <circle r="22" fill="#fff" stroke="#0f172a" stroke-width="2"/>
+    <path d="M0 -14 L4 -4 L14 0 L4 4 L0 14 L-4 4 L-14 0 L-4 -4 Z" fill="#10b981"/>
+  </g>
+</svg>

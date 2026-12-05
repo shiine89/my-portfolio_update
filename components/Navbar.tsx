@@ -17,6 +17,19 @@ const links = [
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const [active, setActive] = useState('home');
+
+  useEffect(() => {
+    const io = new IntersectionObserver(
+      (es) => es.forEach((e) => e.isIntersecting && setActive(e.target.id)),
+      { rootMargin: '-45% 0px -50% 0px' },
+    );
+    links.forEach((l) => {
+      const el = document.getElementById(l.href.replace('/#', ''));
+      if (el) io.observe(el);
+    });
+    return () => io.disconnect();
+  }, []);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -29,7 +42,7 @@ export default function Navbar() {
     <motion.header
       initial={{ y: -80, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
-      transition={{ duration: 0.8, delay: 1.4, ease: 'easeOut' }}
+      transition={{ duration: 0.8, delay: 2.6, ease: 'easeOut' }}
       className='fixed inset-x-0 top-4 z-50 px-4'
     >
       <nav
@@ -48,9 +61,16 @@ export default function Navbar() {
             <li key={l.label}>
               <Link
                 href={l.href}
-                className='rounded-full px-3.5 py-2 text-sm font-medium text-ink-600 transition hover:bg-white/70 hover:text-ink-900'
+                className='relative rounded-full px-3.5 py-2 text-sm font-medium text-ink-600 transition hover:bg-white/70 hover:text-ink-900'
               >
-                {l.label}
+                {active === l.href.replace('/#', '') && (
+                  <motion.span
+                    layoutId='nav-pill'
+                    transition={{ type: 'spring', stiffness: 380, damping: 30 }}
+                    className='absolute inset-0 rounded-full bg-white/80 shadow-lux-sm'
+                  />
+                )}
+                <span className='relative'>{l.label}</span>
               </Link>
             </li>
           ))}

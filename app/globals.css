@@ -1,0 +1,89 @@
+:root {
+  --color-bg: #1a1c1a;
+  --color-surface: #242624;
+  --color-surface-light: #2d302d;
+  --color-accent: #800020; /* Burgundy */
+  --color-accent-glow: rgba(128, 0, 32, 0.3);
+  --color-cream: #f5f5dc;
+  --color-text-primary: #f5f5dc;
+  --color-text-secondary: #a1a1aa;
+  --color-text-muted: #71717a;
+  --color-border: rgba(245, 245, 220, 0.1);
+  --color-border-hover: rgba(128, 0, 32, 0.4);
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  background-color: #1a1c1a;
+}
+
+body {
+  @apply bg-[#1a1c1a] text-[#f5f5dc] antialiased selection:bg-accent/30;
+  overflow-x: hidden;
+  color: #f5f5dc;
+}
+
+.glass {
+  background: rgba(36, 38, 36, 0.7);
+  border: 1px solid rgba(245, 245, 220, 0.08);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.glass-strong {
+  background: rgba(45, 48, 45, 0.85);
+  border: 1px solid rgba(245, 245, 220, 0.12);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+}
+
+.mesh-bg {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(128, 0, 32, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(107, 142, 35, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 50% 50%, #1a1c1a 0%, #0d0e0d 100%);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #f5f5dc 0%, #d4af37 50%, #800020 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.shadow-lux {
+  box-shadow: 0 0 60px -15px rgba(0, 0, 0, 0.8), 0 0 20px -10px rgba(128, 0, 32, 0.1);
+}
+
+.shadow-glow {
+  box-shadow: 0 0 30px rgba(128, 0, 32, 0.3);
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.animate-spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+.cursor-blink {
+  animation: blink 1s step-end infinite;
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}

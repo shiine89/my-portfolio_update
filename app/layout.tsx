@@ -5,6 +5,10 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import CursorGlow from '@/components/CursorGlow';
 import Preloader from '@/components/Preloader';
+import ScrollProgress from '@/components/ScrollProgress';
+import Ambient from '@/components/Ambient';
+import TiltEffect from '@/components/TiltEffect';
+import RouteCurtain from '@/components/RouteCurtain';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 const sora = Sora({ subsets: ['latin'], variable: '--font-sora' });
@@ -21,6 +25,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang='en' className={`${inter.variable} ${sora.variable}`}>
       <body className='font-sans'>
         <Preloader />
+        <ScrollProgress />
+        <Ambient />
+        <TiltEffect />
+        <RouteCurtain />
         <CursorGlow />
         <Navbar />
         {children}

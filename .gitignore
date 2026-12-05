@@ -1,0 +1,18 @@
+node_modules
+.next
+out
+*.log
+.env*
+.DS_Store
+*.tsbuildinfo
+
+# Local / OS files
+.claude/settings.local.json
+Desktop.ini
+*.7z
+
+# Old copy of the project (kept on disk, not in the repo)
+my_portfolio-feat-premium-portfolio-website/
+
+# Accidental draft files
+*.tsx`

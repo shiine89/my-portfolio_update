@@ -11,8 +11,8 @@ export default function Magnetic({ children, className }: { children: ReactNode;
     const r = ref.current?.getBoundingClientRect();
     if (!r) return;
     setPos({
-      x: (e.clientX - r.left - r.width / 2) * 0.25,
-      y: (e.clientY - r.top - r.height / 2) * 0.25,
+      x: (e.clientX - r.left - r.width / 2) * 0.45, // Increased from 0.25 for stronger attraction
+      y: (e.clientY - r.top - r.height / 2) * 0.45, // Increased from 0.25 for stronger attraction
     });
   };
 
@@ -22,7 +22,12 @@ export default function Magnetic({ children, className }: { children: ReactNode;
       onMouseMove={onMove}
       onMouseLeave={() => setPos({ x: 0, y: 0 })}
       animate={{ x: pos.x, y: pos.y }}
-      transition={{ type: 'spring', stiffness: 220, damping: 16 }}
+      transition={{
+        type: 'spring',
+        stiffness: 300, // Increased for snappier response
+        damping: 20,    // Adjusted for a cleaner, less-bouncy return
+        mass: 0.8       // Lighter mass for faster acceleration
+      }}
       className={className}
     >
       {children}

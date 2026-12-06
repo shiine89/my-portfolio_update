@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
+  <title id="title">EnG. Shiine — Full-Stack Software Engineer · Web &amp; Mobile</title>
+  <desc id="desc">Portfolio banner: Design · Develop · Deliver. Turning ideas into digital solutions.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B211E"/>
+      <stop offset="0.6" stop-color="#092A25"/>
+      <stop offset="1" stop-color="#0F3D3A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#C0835A" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#C0835A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D9A27A"/>
+      <stop offset="1" stop-color="#A66A43"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#F5DDC5" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="340" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="340" rx="24" fill="url(#grid)"/>
+  <rect width="1280" height="340" rx="24" fill="url(#glow)"/>
+
+  <!-- Orbital motif echoing the site's 3D hero -->
+  <g transform="translate(1040 170)" fill="none">
+    <ellipse rx="190" ry="70" stroke="#D9A27A" stroke-opacity="0.55" transform="rotate(-18)"/>
+    <ellipse rx="150" ry="120" stroke="#F5DDC5" stroke-opacity="0.18" transform="rotate(30)"/>
+    <ellipse rx="210" ry="48" stroke="#C0835A" stroke-opacity="0.4" transform="rotate(62)"/>
+    <circle r="78" stroke="#F5DDC5" stroke-opacity="0.22" stroke-dasharray="3 7"/>
+    <circle r="46" stroke="#F5DDC5" stroke-opacity="0.12"/>
+    <circle cx="178" cy="-58" r="7" fill="#D9A27A"/>
+    <circle cx="-120" cy="96" r="5" fill="#F5DDC5"/>
+    <circle cx="40" cy="-118" r="4" fill="#7FC8B0"/>
+    <text x="0" y="12" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="34" font-weight="700" fill="#F5DDC5">&lt;/&gt;</text>
+  </g>
+
+  <!-- Copy -->
+  <text x="72" y="92" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3.5" fill="#F5DDC5" fill-opacity="0.8">FULL-STACK SOFTWARE ENGINEER · WEB &amp; MOBILE</text>
+  <text x="70" y="160" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="#F5DDC5">EnG. Shiine</text>
+  <text x="72" y="208" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#F5DDC5">Engineering Digital Products That Scale.</text>
+  <rect x="72" y="236" width="120" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="72" y="276" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#D9A27A">Design · Develop · Deliver</text>
+  <text x="330" y="276" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" font-style="italic" fill="#F5DDC5" fill-opacity="0.75">— Turning ideas into digital solutions.</text>
+</svg>

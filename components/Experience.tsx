@@ -44,10 +44,18 @@ function JobCard({ job, index }: { job: Job; index: number }) {
   return (
     <Reveal delay={index * 0.06}>
       <article className='relative rounded-glass border border-cream/10 bg-forest-700/50 p-6 shadow-lux-sm transition-colors duration-200 hover:border-cream/25 sm:p-7'>
-        <header className='flex flex-wrap items-start justify-between gap-x-6 gap-y-2'>
-          <div>
-            <h4 className='font-display text-xl font-bold text-cream'>{t(job.title)}</h4>
-            <p className='mt-1 font-semibold text-copper-light'>{job.company}</p>
+        <header className='flex flex-wrap items-start justify-between gap-x-6 gap-y-3'>
+          <div className='flex items-center gap-4'>
+            {job.logo && (
+              // Light tile: several logos have dark lettering that would vanish on the green card.
+              <span className='flex h-16 min-w-[64px] max-w-[150px] shrink-0 items-center justify-center rounded-2xl bg-[#FBF7F2] px-2.5 py-2 shadow-lux-sm'>
+                <img src={job.logo} alt={`${job.company} logo`} className='h-full w-auto object-contain' loading='lazy' />
+              </span>
+            )}
+            <div>
+              <h4 className='font-display text-xl font-bold text-cream'>{t(job.title)}</h4>
+              <p className='mt-1 font-semibold text-copper-light'>{job.company}</p>
+            </div>
           </div>
           <div className='text-sm text-cream/65 sm:text-right'>
             <p>

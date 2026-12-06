@@ -2,6 +2,8 @@ import type { T } from '@/lib/i18n';
 
 export type Job = {
   company: string;
+  /** Company logo, background removed. */
+  logo?: string;
   title: T;
   /** ISO-ish start/end for <time>; end omitted means "Present". */
   start: string;
@@ -19,6 +21,7 @@ export type Job = {
 export const experience: Job[] = [
   {
     company: 'Mareeg Softwares',
+    logo: '/projects/mareeg/icon.png',
     title: { en: 'Co-founder & Lead Software Engineer', so: 'La-aasaase & Injineerka Hoggaamiya Software-ka' },
     start: '2025',
     period: { en: '2025 – Present', so: '2025 – Hadda' },
@@ -92,7 +95,8 @@ export const experience: Job[] = [
     tech: ['HTML', 'CSS', 'JavaScript', 'React', 'Node.js', 'Python', 'Flutter', 'Firebase', 'Supabase'],
   },
   {
-    company: 'Dawad Enterprise',
+    company: 'Daawad Enterprise',
+    logo: '/experience/daawad.png',
     title: { en: 'Data Support', so: 'Taageerada Xogta' },
     start: '2025-04',
     end: '2026-01',
@@ -124,6 +128,7 @@ export const experience: Job[] = [
   },
   {
     company: 'Shire General Trading Co.',
+    logo: '/experience/shire.png',
     title: { en: 'WFP-Related Programme & Service Support Assistant', so: 'Kaaliyaha Taageerada Barnaamijka & Adeegga (WFP)' },
     start: '2021-02',
     end: '2023-12',
@@ -174,6 +179,7 @@ export const experience: Job[] = [
 export const internships: Job[] = [
   {
     company: 'T Hub Innovation Center',
+    logo: '/experience/thub.png',
     title: { en: 'Software Development Intern', so: 'Tababbarte Horumarinta Software' },
     start: '2026-07',
     end: '2026-09',
@@ -205,6 +211,7 @@ export const internships: Job[] = [
   },
   {
     company: 'CodeAlpha',
+    logo: '/experience/codealpha.png',
     title: { en: 'Full-Stack Development Intern', so: 'Tababbarte Horumarinta Full-Stack' },
     start: '2026-06',
     end: '2026-08',

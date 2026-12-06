@@ -58,8 +58,8 @@ export const projectDetails: Record<string, ProjectDetails> = {
       so: 'Website full-stack ah oo ku dhisan TanStack Start (React 19) oo leh Bogga Hore, Ku Saabsan, Adeegyada, Mashaariicda iyo Xiriir. Mashaariicda waxaa maamula hal fayl xog oo nooc leh, oo lagu shaandheeyo Mobile Apps, Web Development iyo Branding; mashruuc kastaa bog gaar ah ayuu leeyahay; codsiyaduna waxay maraan server route oo email u dira kooxda.',
     },
     outcome: {
-      en: 'Live at mareegsoftwares.net on Cloudflare Workers with automatic deploys from GitHub, a nonce-based Content Security Policy and HSTS, light and dark themes, and a portfolio of 11 delivered projects, including HoyiHel, Somali Quizlet, PTMS and DalabPlus.',
-      so: 'Wuxuu ku shaqeeyaa mareegsoftwares.net oo saaran Cloudflare Workers, wuxuuna si toos ah uga daabacmaa GitHub. Wuxuu leeyahay Content Security Policy nonce ku salaysan iyo HSTS, mawduuc iftiin iyo mugdi ah, iyo portfolio 11 mashruuc oo la dhammeeyey, oo ay ku jiraan HoyiHel, Somali Quizlet, PTMS iyo DalabPlus.',
+      en: 'Mareeg now wins work from one credible home online: clients see 11 delivered projects before the first call, enquiries land straight in the team’s inbox, and every update goes live automatically on each push, with no manual deploys and security built in from day one.',
+      so: 'Mareeg hadda waxay shaqo ka hesho hal meel online ah oo la isku halleyn karo: macaamiishu waxay arkaan 11 mashruuc oo la dhammeeyey ka hor wicitaanka koowaad, codsiyaduna waxay si toos ah u gaaraan sanduuqa email-ka kooxda, cusboonaysiin kastana si toos ah ayay u baxdaa push kasta kadib, iyadoo aan la gacan ku daabicin, ammaankuna uu ka mid yahay bilowgii hore.',
     },
     highlights: [
       { value: '11', label: { en: 'Projects showcased', so: 'Mashaariic la soo bandhigay' } },

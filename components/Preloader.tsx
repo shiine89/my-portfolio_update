@@ -40,12 +40,12 @@ export default function Preloader() {
           <motion.div
             exit={{ y: '-100%' }}
             transition={{ duration: 1, ease }}
-            className='absolute inset-x-0 top-0 h-1/2 bg-white'
+            className='absolute inset-x-0 top-0 h-1/2 bg-cream'
           />
           <motion.div
             exit={{ y: '100%' }}
             transition={{ duration: 1, ease }}
-            className='absolute inset-x-0 bottom-0 h-1/2 bg-white'
+            className='absolute inset-x-0 bottom-0 h-1/2 bg-cream'
           />
           <motion.div
             exit={{ opacity: 0, scale: 1.08, filter: 'blur(8px)' }}
@@ -53,7 +53,7 @@ export default function Preloader() {
             className='absolute inset-0 flex items-center justify-center'
           >
             <div className='text-center'>
-              <p className='flex justify-center overflow-hidden pb-2 font-display text-4xl font-bold tracking-tight text-ink-900 md:text-6xl'>
+              <p className='flex justify-center overflow-hidden pb-2 font-display text-4xl font-bold tracking-tight text-bordo md:text-6xl'>
                 {NAME.split('').map((ch, i) => (
                   <motion.span
                     key={i}
@@ -66,13 +66,13 @@ export default function Preloader() {
                   </motion.span>
                 ))}
               </p>
-              <div className='mx-auto mt-5 h-1 w-48 overflow-hidden rounded-full bg-ink-900/10 md:w-64'>
+              <div className='mx-auto mt-5 h-1 w-48 overflow-hidden rounded-full bg-bordo/15 md:w-64'>
                 <div
-                  className='h-full origin-left rounded-full bg-accent shadow-glow'
+                  className='h-full origin-left rounded-full bg-bordo'
                   style={{ transform: `scaleX(${n / 100})` }}
                 />
               </div>
-              <p className='mt-4 font-display text-sm font-semibold tabular-nums tracking-widest text-ink-400'>
+              <p className='mt-4 font-display text-sm font-semibold tabular-nums tracking-widest text-bordo/70'>
                 {String(n).padStart(3, '0')}
               </p>
             </div>

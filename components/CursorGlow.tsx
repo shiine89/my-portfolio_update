@@ -53,7 +53,7 @@ export default function CursorGlow() {
         style={{ x: dotX, y: dotY }}
         animate={{
           scale: down ? 0.7 : hover ? 4 : 1,
-          backgroundColor: hover ? 'rgba(var(--accent-rgb), 0.2)' : 'rgba(255, 255, 255, 0.7)',
+          backgroundColor: hover ? 'rgba(245, 218, 191, 0.2)' : 'rgba(255, 255, 255, 0.7)',
         }}
         transition={{ type: 'spring', stiffness: 400, damping: 25 }}
         className={`absolute -ml-1.5 -mt-1.5 h-3 w-3 rounded-full border border-accent`}

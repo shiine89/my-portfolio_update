@@ -1,33 +1,18 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
 
-const ease = [0.76, 0, 0.24, 1] as const;
-
+// Each page fades and rises in. There is no full-screen cover any more, so content is
+// never hidden behind an overlay while the page loads.
 export default function Template({ children }: { children: React.ReactNode }) {
+  const reduce = useReducedMotion();
   return (
-    <>
-      <motion.div
-        aria-hidden='true'
-        initial={{ scaleY: 1 }}
-        animate={{ scaleY: 0 }}
-        transition={{ duration: 0.8, delay: 0.1, ease }}
-        className='pointer-events-none fixed inset-0 z-[88] origin-top bg-accent'
-      />
-      <motion.div
-        aria-hidden='true'
-        initial={{ scaleY: 1 }}
-        animate={{ scaleY: 0 }}
-        transition={{ duration: 0.8, delay: 0.2, ease }}
-        className='pointer-events-none fixed inset-0 z-[90] origin-top bg-ink-900'
-      />
-      <motion.div
-        initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
-      >
-        {children}
-      </motion.div>
-    </>
+    <motion.div
+      initial={reduce ? false : { opacity: 0, y: 24 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
+    >
+      {children}
+    </motion.div>
   );
 }

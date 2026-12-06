@@ -7,17 +7,16 @@ import CursorGlow from '@/components/CursorGlow';
 import Preloader from '@/components/Preloader';
 import ScrollProgress from '@/components/ScrollProgress';
 import Ambient from '@/components/Ambient';
-import TiltEffect from '@/components/TiltEffect';
 import RouteCurtain from '@/components/RouteCurtain';
+import { LanguageProvider } from '@/lib/i18n';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 const sora = Sora({ subsets: ['latin'], variable: '--font-sora' });
 
 export const metadata: Metadata = {
-  title: 'EnG Shiine — Full-Stack Engineer, Product Designer, Data & AI Developer',
-  description:
-    'I build scalable digital products, intelligent systems, and premium user experiences that solve real-world business problems.',
-  keywords: ['Full-Stack Engineer', 'Product Designer', 'AI Developer', 'SaaS', 'UI/UX', 'EnG Shiine'],
+  title: 'EnG Shiine — Full-Stack & App Developer',
+  description: 'Full-stack and mobile app developer building web platforms, iOS & Android apps and APIs.',
+  keywords: ['Full-Stack Developer', 'App Developer', 'React', 'Next.js', 'React Native', 'Flutter', 'EnG Shiine'],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -27,12 +26,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Preloader />
         <ScrollProgress />
         <Ambient />
-        <TiltEffect />
         <RouteCurtain />
         <CursorGlow />
-        <Navbar />
-        {children}
-        <Footer />
+        <LanguageProvider>
+          <Navbar />
+          {children}
+          <Footer />
+        </LanguageProvider>
       </body>
     </html>
   );

@@ -43,7 +43,7 @@ export default function Testimonials() {
                 </div>
                 <blockquote className='mt-4 flex-1 leading-relaxed text-ink-600'>&ldquo;{t.quote}&rdquo;</blockquote>
                 <figcaption className='mt-6 flex items-center gap-3'>
-                  <span className='flex h-11 w-11 items-center justify-center rounded-full bg-ink-900 font-display text-sm font-bold text-white'>
+                  <span className='flex h-11 w-11 items-center justify-center rounded-full bg-ink-900 font-display text-sm font-bold text-cream'>
                     {initials(t.name)}
                   </span>
                   <div>
@@ -64,7 +64,7 @@ export default function Testimonials() {
             </div>
             <button
               type='button'
-              className='group flex h-14 w-14 items-center justify-center rounded-full bg-ink-900 text-white transition duration-300 hover:shadow-glow'
+              className='group flex h-14 w-14 items-center justify-center rounded-full bg-ink-900 text-cream transition duration-300 hover:shadow-glow'
               aria-label='Play video testimonials'
             >
               <span className='ml-0.5 inline-block border-y-8 border-l-[14px] border-y-transparent border-l-white transition group-hover:border-l-accent' />

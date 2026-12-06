@@ -34,7 +34,7 @@ export default function FAQ() {
                     <motion.span
                       animate={{ rotate: isOpen ? 45 : 0 }}
                       transition={{ duration: 0.3 }}
-                      className='flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-ink-900 text-lg leading-none text-white'
+                      className='flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-ink-900 text-lg leading-none text-cream'
                       aria-hidden='true'
                     >
                       +

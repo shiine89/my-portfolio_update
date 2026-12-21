@@ -20,7 +20,7 @@ const MOTTO = ['Design', 'Develop', 'Deliver'];
 
 const links = [
   { label: 'GitHub', href: 'https://github.com/shiine89' },
-  { label: 'LinkedIn', href: '#' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/eng-shiine-5a716729a' },
   { label: 'Behance', href: '#' },
   { label: 'Email', href: 'mailto:Abdilaahishiine9@gmail.com' },
   { label: 'Resume', href: '#' },

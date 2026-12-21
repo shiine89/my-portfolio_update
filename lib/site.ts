@@ -19,5 +19,6 @@ export const SITE = {
   region: 'Puntland',
   country: 'SO',
   github: 'https://github.com/shiine89',
+  linkedin: 'https://www.linkedin.com/in/eng-shiine-5a716729a',
   company: { name: 'Mareeg Softwares', url: 'https://mareegsoftwares.net' },
 };

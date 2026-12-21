@@ -34,7 +34,7 @@ const copy = {
 const channels = [
   { label: 'Email', value: 'abdilaahishiine9@gmail.com', href: 'mailto:abdilaahishiine9@gmail.com' },
   { label: 'WhatsApp', value: 'Chat on WhatsApp', href: 'https://wa.me/252905816269?text=Soo DHowow' },
-  { label: 'LinkedIn', value: '/in/engshiine', href: '#' },
+  { label: 'LinkedIn', value: '/in/eng-shiine', href: 'https://www.linkedin.com/in/eng-shiine-5a716729a' },
   { label: 'GitHub', value: '@shiine89', href: 'https://github.com/shiine89' },
 ];
 

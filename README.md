@@ -192,6 +192,7 @@ Si aad u furto: `npm install` kadibna `npm run dev`, oo fur **http://localhost:3
 [![Email](https://img.shields.io/badge/Email-abdilaahishiine9%40gmail.com-A66A43?style=flat-square&logo=gmail&logoColor=white)](mailto:abdilaahishiine9@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/252905816269)
 [![GitHub](https://img.shields.io/badge/GitHub-shiine89-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shiine89)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eng._Shiine-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eng-shiine-5a716729a)
 [![Website](https://img.shields.io/badge/Web-engshiine.net-0F3D3A?style=flat-square&logo=googlechrome&logoColor=white)](https://www.engshiine.net)
 
 <sub>© 2026 EnG. Shiine. All rights reserved. Project names, logos and screenshots belong to their respective owners.</sub>

@@ -65,7 +65,7 @@ const jsonLd = {
       address: { '@type': 'PostalAddress', addressLocality: SITE.locality, addressRegion: SITE.region, addressCountry: SITE.country },
       worksFor: { '@type': 'Organization', name: SITE.company.name, url: SITE.company.url },
       knowsAbout: ['Full-stack web development', 'Mobile app development', 'Flutter', 'React', 'Next.js', 'Node.js', 'Supabase', 'ERP systems', 'UI/UX design'],
-      sameAs: [SITE.github, SITE.company.url],
+      sameAs: [SITE.github, SITE.linkedin, SITE.company.url],
     },
     {
       '@type': 'WebSite',
